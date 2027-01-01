@@ -42,7 +42,7 @@ let package = Package(
         // Pinned to a minor, as deepwiki-mcp pins it: pre-1.0, its README states that a minor
         // bump (0.X.0) may break. 0.12.1 is the latest release (2026-05-07), the source M2 was
         // planned against.
-        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", .upToNextMinor(from: "0.12.1")),
+        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", .upToNextMinor(from: "1.0.0")),
         // YAML round-trip for the maintainer spec tool only.
         .package(url: "https://github.com/jpsim/Yams", from: "6.0.0"),
         // DocC catalog rendering via `swift package generate-documentation`.
